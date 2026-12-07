@@ -12,7 +12,7 @@ O objetivo do projeto é simular uma plataforma de reservas desportivas simples,
 
 ---
 ![Reservas](Projeto_EasySport/sports.PNG) 
-[](Projeto_EasySport/reserva.PNG)
+![](Projeto_EasySport/reserva.PNG)
 ## Funcionalidades
 
 ### Utilizador
