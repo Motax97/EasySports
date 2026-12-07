@@ -11,7 +11,7 @@ A plataforma permite a utilização por dois tipos de utilizadores:
 O objetivo do projeto é simular uma plataforma de reservas desportivas simples, organizada e funcional, com uma interface moderna e fácil de utilizar.
 
 ---
-![Reservas](Projeto_EasySport/sports.png)
+![Reservas]([Projeto_EasySport/sports.png](https://github.com/Motax97/EasySports/blob/aa5fe07e9edf7756478c9c4a9b05dcd0893ec1a6/Projeto_EasySport/sports.PNG))
 ## Funcionalidades
 
 ### Utilizador
